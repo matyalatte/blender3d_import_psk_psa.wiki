@@ -21,7 +21,7 @@ Then, open the `PSK/PSA` panel and click `Combine psk and gltf`.<br>
 ![combine](https://user-images.githubusercontent.com/69258547/155827521-1df95def-c3bc-462b-b4c9-199c2476efc6.jpg)
 
 ### 4. Edit mesh
-Edit mesh whatever you want.
+Edit the mesh as you like.
 
 ### 5. Save .blend
 Save the scene as .blend before exporting.
