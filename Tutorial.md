@@ -3,7 +3,7 @@
 You don't need to set up import options.<br>
 Just click the import button and select a psk file.<br>
 ![import_psk](https://user-images.githubusercontent.com/69258547/155827059-cf1c501e-60e4-44ae-af25-6c3ae6b401dc.png)<br>
-\* Prease note that this step will change the unit scale to 0.01.
+\* Please note that this step will change the unit scale to 0.01.
 
 ### 2. Import .gltf (Optional)
 .psk has shading problems due to broken normals.<br>
